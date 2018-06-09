@@ -6,7 +6,7 @@ HP Pie Boolean is a <b>[Blender](https://www.blender.org)</b> add-on to quickly 
 !['Popup Boolean Menu'](https://raw.githubusercontent.com/wiki/schroef/heavypoly-pie-boolean/images/bool-wmmenu-screenshot.png)
 >Preview of popup Boolean menu
 
-## Workdflow
+## Workflow
 
 Take a look at this video and see how this menu works
 
